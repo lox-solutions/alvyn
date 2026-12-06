@@ -97,7 +97,9 @@
       "@whatwg-node/fetch@0": "0.12.1",
       "@graphql-tools/merge>@graphql-tools/utils": "12.0.2",
       "@graphql-tools/utils@9": "12.0.2",
-      "exact-mirror@0": "1.1.1"
+      "exact-mirror@0": "1.1.1",
+      "@elysia/graphql-yoga>graphql-yoga": "6.1.1",
+      "graphql-mobius>graphql-yoga": "6.1.1"
     }
   }
 }
